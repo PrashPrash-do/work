@@ -14,3 +14,10 @@ services:
         fromDatabase: { name: secure-notes-db, property: connectionString }
       - key: JWT_SECRET
         generateValue: true
+  - type: web
+    name: phishing-analyzer
+    runtime: python
+    plan: free
+    rootDir: phishing-analyzer
+    buildCommand: "true"
+    startCommand: python app.py
