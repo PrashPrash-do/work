@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: phishing-analyzer
+    runtime: python
+    plan: free
+    rootDir: phishing-analyzer
+    buildCommand: "true"
+    startCommand: python app.py

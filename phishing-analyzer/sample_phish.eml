@@ -1,0 +1,8 @@
+From: PayPal Support <help@paypa1-secure.example>
+Reply-To: collect@mailbox.example
+Subject: Urgent: your account is suspended
+Authentication-Results: mx.example; spf=fail; dkim=none; dmarc=fail
+Content-Type: text/html
+
+<p>Verify your account within 24 hours.</p>
+<a href="http://198.51.100.7/login">https://www.paypal.com</a>

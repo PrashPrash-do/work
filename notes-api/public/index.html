@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Secure Notes</title><link rel="stylesheet" href="style.css"></head>
+<body><h1>Secure Notes</h1><p id="msg" role="alert"></p>
+<form id="auth"><input id="email" type="email" placeholder="Email" required><input id="password" type="password" placeholder="Password (8+ characters)" minlength="8" required>
+<button value="login">Log in</button><button value="register">Create account</button></form>
+<section id="app" hidden><form id="add"><input id="body" maxlength="2000" placeholder="New note" required><button>Save</button></form><ul id="notes"></ul><button id="logout">Log out</button></section>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,6 @@
+From: Priya <priya@college.example>
+Subject: Notes from class
+Authentication-Results: mx.example; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/plain
+
+Here are the notes: https://college.example/notes

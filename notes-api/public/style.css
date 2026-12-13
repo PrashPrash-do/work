@@ -1,0 +1,2 @@
+[hidden]{display:none!important}body{font-family:system-ui;max-width:560px;margin:auto;padding:16px}form{display:flex;flex-wrap:wrap;gap:8px}
+input{flex:1;min-width:180px;padding:10px}button{padding:10px 16px}li{margin:8px 0;overflow-wrap:anywhere}#msg{color:#b91c1c}

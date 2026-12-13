@@ -1,0 +1,16 @@
+databases:
+  - name: secure-notes-db
+    plan: free
+services:
+  - type: web
+    name: secure-notes
+    runtime: node
+    plan: free
+    rootDir: notes-api
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase: { name: secure-notes-db, property: connectionString }
+      - key: JWT_SECRET
+        generateValue: true
