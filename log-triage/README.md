@@ -1,5 +1,7 @@
 # Log Triage Assistant
 
+**Live in your browser:** https://prashprash-do.github.io/Prashanth.githu.io/logs/
+
 Groups SSH login events by IP, labels them benign / suspicious / incident with simple rules, and can ask an LLM for a second opinion. `evaluate.py` measures how often each is wrong.
 
     python triage.py sample_auth.log

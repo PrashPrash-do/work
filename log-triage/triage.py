@@ -27,7 +27,7 @@ def rules(events):
     if success_after:
         return "incident", "A password login succeeded after repeated failures."
     if fails >= 5 or len(users) >= 3:
-        return "suspicious", f"{fails} failed logins across {len(users)} user names."
+        return "suspicious", f"{fails} failed logins across {len(users)} user name{'' if len(users) == 1 else 's'}."
     return "benign", "Normal login activity."
 
 
