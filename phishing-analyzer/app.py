@@ -43,4 +43,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    ThreadingHTTPServer(("0.0.0.0", int(os.environ.get("PORT", 8000))), Handler).serve_forever()
+    port = os.environ.get("PORT")
+    host = "0.0.0.0" if port else "127.0.0.1"  # locally, only this computer can open it
+    print(f"Open http://localhost:{port or 8000}  (press Ctrl+C to stop)")
+    ThreadingHTTPServer((host, int(port or 8000)), Handler).serve_forever()

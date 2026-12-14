@@ -7,3 +7,10 @@ Notes app with a REST API: scrypt password hashing, short-lived JWTs, roles chec
     DATABASE_URL=<throwaway database> npm test   # drops the tables first
 
 Make yourself admin: `UPDATE users SET role = 'admin' WHERE email = 'you@example.com';`
+
+## Beginner mode
+
+Without `DATABASE_URL`, `npm start` keeps data in `notes-api/data/` and needs no database server:
+
+    npm install
+    npm start
