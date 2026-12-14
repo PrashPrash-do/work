@@ -10,4 +10,4 @@ fi
 for i in $(seq 1 8); do
   ssh -o BatchMode=yes -o ConnectTimeout=3 -o StrictHostKeyChecking=accept-new "labtest$i@$target" true || true
 done
-echo "Done. Check the Wazuh dashboard for rules 5710 and 5760."
+echo "Done. Check the Wazuh dashboard for rule 5710 (unknown user)."
